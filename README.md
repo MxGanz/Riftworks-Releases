@@ -18,4 +18,4 @@ The official [content pack and texture sheet guide](docs/MODDING.md) explains ed
 
 The `assets/sha256/` directory contains approved public runtime presentation assets. Each filename is its SHA-256 digest. A compatible server can reference an immutable Git commit through jsDelivr; clients verify the downloaded bytes against the manifest before use. The assets are intended for rendering within Riftworks.
 
-The game is proprietary. See [LICENSE](LICENSE) for the rights notice. The source repository is maintained privately.
+The game is proprietary. See [EULA](EULA.txt) for the rights notice. The source repository is maintained privately.
