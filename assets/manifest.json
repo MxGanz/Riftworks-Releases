@@ -1,0 +1,10 @@
+{
+	"format": 1,
+	"pages": [
+		{
+			"kind": "terrain_atlas_png",
+			"sha256": "d0770a98d88b1961446cd27614ad4a8be3f3021bd9394ad1d1853c29b4c358d9",
+			"size": 34046
+		}
+	]
+}
