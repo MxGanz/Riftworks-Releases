@@ -1,10 +1,15 @@
 {
+	"alternate_packaged_page": {
+		"kind": "terrain_atlas_png",
+		"sha256": "d0770a98d88b1961446cd27614ad4a8be3f3021bd9394ad1d1853c29b4c358d9",
+		"size": 34046
+	},
 	"format": 1,
 	"pages": [
 		{
 			"kind": "terrain_atlas_png",
-			"sha256": "d0770a98d88b1961446cd27614ad4a8be3f3021bd9394ad1d1853c29b4c358d9",
-			"size": 34046
+			"sha256": "fff6edbcae5b805e374cd76e061bbd3ff418a6ce945835ad892c61bd37406589",
+			"size": 33955
 		}
 	]
 }
